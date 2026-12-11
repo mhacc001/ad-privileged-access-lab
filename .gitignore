@@ -1,0 +1,3 @@
+.secrets/
+*.pem
+__pycache__/

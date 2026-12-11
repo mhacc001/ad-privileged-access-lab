@@ -1,0 +1,5 @@
+[DRY-RUN] Leaver
+  - offboard zmarsh (terminated 2026-11-20): snapshot 5 groups, disable, strip groups, move to Disabled-Users
+  - offboard idiaz (terminated 2026-11-20): snapshot 4 groups, disable, strip groups, move to Disabled-Users
+  - offboard vnash (terminated 2026-11-20): snapshot 4 groups, disable, strip groups, move to Disabled-Users
+

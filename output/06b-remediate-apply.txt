@@ -1,0 +1,10 @@
+REMOVE ehayes from Domain Admins - Daily account; uses adm-ehayes (Tier 0) for admin work
+REMOVE ayork from Domain Admins - Daily account; server work needs Tier 1 only via adm-ayork
+REMOVE svc-backup from Domain Admins - Service account does not need DA; Kerberoastable with SPN
+REMOVE adm-oldadmin from Administrators - Disabled former admin still in Administrators
+REMOVE fshaw from Account Operators - Helpdesk gets delegated password reset instead of Account Operators
+Delegated Reset Password + Unlock on OU=Users to Helpdesk-Password-Reset (fshaw, istone, lpage)
+Cleared adminCount and restored ACL inheritance on de-privileged accounts
+DISABLE orphan test.user (groups: DL_Finance_Share_RW) - not in HR, no owner
+DISABLE orphan temp.contractor (groups: DL_IT_Tools, GG_IT) - not in HR, no owner
+

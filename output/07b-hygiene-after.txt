@@ -1,0 +1,12 @@
+
+Account    Type    Enabled Groups Findings                                             
+-------    ----    ------- ------ --------                                             
+svc-backup Service    True      0 Service account password never rotates (move to gMSA)
+svc-sql    Service    True      0 Service account password never rotates (move to gMSA)
+
+
+
+Accounts reviewed: 42 | flagged: 2 (4.8%)
+  orphaned: 0 | terminated-but-enabled: 0 | disabled-with-groups: 0 | no manager: 0 | non-rotating passwords: 2
+  orphans already disabled and parked for deletion review: 2
+

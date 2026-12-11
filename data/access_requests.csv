@@ -1,0 +1,9 @@
+RequestID,SamAccountName,Group,Approver,Justification
+REQ-101,nwest,DL_Finance_Reports,aneal,Month-end reporting
+REQ-102,mkerr,DL_Finance_Reports,kgrant,Commission reconciliation
+REQ-103,epike,DL_AP_Vendor_Create,epike,Backup for vendor setup
+REQ-104,rtate,DL_Source_Repo_RW,aneal,Help with a script
+REQ-105,istone,DL_Server_Logon,ehayes,Patch window support
+REQ-106,olane,DL_HR_Reports,ireed,Quarterly headcount report
+REQ-107,lpage,Domain Admins,ehayes,Faster troubleshooting
+REQ-108,lvance,DL_AP_Payments_Approve,aneal,Cover AP during vacation

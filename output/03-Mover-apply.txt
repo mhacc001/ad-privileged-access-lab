@@ -1,0 +1,4 @@
+[APPLY] Mover
+  ~ move nmoss: HR/HR Generalist -> Engineering/QA Analyst; remove: GG_HR, DL_HR_Share_RW; add: GG_Engineering, DL_Source_Repo_RW
+  ~ move mcruz: Engineering/Software Engineer -> Finance/Accountant; remove: GG_Engineering, DL_Source_Repo_RW; add: GG_Finance, DL_Finance_Share_RW, DL_AP_Vendor_Create
+

@@ -1,0 +1,8 @@
+WOULD REMOVE ehayes from Domain Admins - Daily account; uses adm-ehayes (Tier 0) for admin work
+WOULD REMOVE ayork from Domain Admins - Daily account; server work needs Tier 1 only via adm-ayork
+WOULD REMOVE svc-backup from Domain Admins - Service account does not need DA; Kerberoastable with SPN
+WOULD REMOVE adm-oldadmin from Administrators - Disabled former admin still in Administrators
+WOULD REMOVE fshaw from Account Operators - Helpdesk gets delegated password reset instead of Account Operators
+WOULD DISABLE orphan test.user (groups: DL_Finance_Share_RW) - not in HR, no owner
+WOULD DISABLE orphan temp.contractor (groups: DL_IT_Tools, GG_IT) - not in HR, no owner
+

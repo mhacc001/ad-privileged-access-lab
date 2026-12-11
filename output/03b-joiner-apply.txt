@@ -1,0 +1,31 @@
+[APPLY] Joiner
+  + create aneal in Finance as Finance Manager; groups: GG_All_Staff, GG_VPN_Users, GG_Finance, DL_Finance_Share_RW, DL_Finance_Reports
+  + create nwest in Finance as Accountant; groups: GG_All_Staff, GG_VPN_Users, GG_Finance, DL_Finance_Share_RW, DL_AP_Vendor_Create
+  + create lbrooks in Finance as Accountant; groups: GG_All_Staff, GG_VPN_Users, GG_Finance, DL_Finance_Share_RW, DL_AP_Vendor_Create
+  + create mhart in Finance as Accountant; groups: GG_All_Staff, GG_VPN_Users, GG_Finance, DL_Finance_Share_RW, DL_AP_Vendor_Create
+  + create epike in Finance as AP Specialist; groups: GG_All_Staff, GG_VPN_Users, GG_Finance, DL_Finance_Share_RW, DL_AP_Payments_Approve
+  + create lvance in Finance as Accountant; groups: GG_All_Staff, GG_VPN_Users, GG_Finance, DL_Finance_Share_RW, DL_AP_Vendor_Create
+  + create ireed in HR as HR Manager; groups: GG_All_Staff, GG_VPN_Users, GG_HR, DL_HR_Share_RW
+  + create olane in HR as HR Generalist; groups: GG_All_Staff, GG_VPN_Users, GG_HR, DL_HR_Share_RW
+  + create nmoss in HR as HR Generalist; groups: GG_All_Staff, GG_VPN_Users, GG_HR, DL_HR_Share_RW
+  + create elowe in HR as HR Generalist; groups: GG_All_Staff, GG_VPN_Users, GG_HR, DL_HR_Share_RW
+  + create rtate in HR as Recruiter; groups: GG_All_Staff, GG_VPN_Users, GG_HR, DL_HR_Share_RW
+  + create lellis in HR as Recruiter; groups: GG_All_Staff, GG_VPN_Users, GG_HR, DL_HR_Share_RW
+  + create afox in HR as HR Generalist; groups: GG_All_Staff, GG_VPN_Users, GG_HR, DL_HR_Share_RW
+  + create kgrant in Sales as Sales Manager; groups: GG_All_Staff, GG_VPN_Users, GG_Sales, DL_CRM_Users
+  + create mkerr in Sales as Account Executive; groups: GG_All_Staff, GG_VPN_Users, GG_Sales, DL_CRM_Users
+  + create jsloan in Sales as Account Executive; groups: GG_All_Staff, GG_VPN_Users, GG_Sales, DL_CRM_Users
+  + create fward in Sales as Sales Rep; groups: GG_All_Staff, GG_VPN_Users, GG_Sales, DL_CRM_Users
+  + create cford in Sales as Sales Rep; groups: GG_All_Staff, GG_VPN_Users, GG_Sales, DL_CRM_Users
+  + create tdunn in Sales as Account Executive; groups: GG_All_Staff, GG_VPN_Users, GG_Sales, DL_CRM_Users
+  + create lross in Engineering as Engineering Manager; groups: GG_All_Staff, GG_VPN_Users, GG_Engineering, DL_Source_Repo_RW
+  + create mcruz in Engineering as Software Engineer; groups: GG_All_Staff, GG_VPN_Users, GG_Engineering, DL_Source_Repo_RW
+  + create rcole in Engineering as Software Engineer; groups: GG_All_Staff, GG_VPN_Users, GG_Engineering, DL_Source_Repo_RW
+  + create hwells in Engineering as Software Engineer; groups: GG_All_Staff, GG_VPN_Users, GG_Engineering, DL_Source_Repo_RW
+  + create jblake in Engineering as QA Analyst; groups: GG_All_Staff, GG_VPN_Users, GG_Engineering, DL_Source_Repo_RW
+  + create oquinn in Engineering as QA Analyst; groups: GG_All_Staff, GG_VPN_Users, GG_Engineering, DL_Source_Repo_RW
+  + create tbell in Engineering as Software Engineer; groups: GG_All_Staff, GG_VPN_Users, GG_Engineering, DL_Source_Repo_RW
+  + create istone in IT as Service Desk Analyst; groups: GG_All_Staff, GG_VPN_Users, GG_IT, DL_IT_Tools
+  + create lpage in IT as Service Desk Analyst; groups: GG_All_Staff, GG_VPN_Users, GG_IT, DL_IT_Tools
+  + create nprice in IT as Systems Administrator; groups: GG_All_Staff, GG_VPN_Users, GG_IT, DL_IT_Tools, DL_Server_Logon
+

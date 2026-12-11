@@ -1,0 +1,21 @@
+Seeded legacy state:
+
+SamAccountName  Enabled Description                   
+--------------  ------- -----------                   
+adm-ayork          True Server admin account for ayork
+adm-ehayes         True Admin account for ehayes      
+adm-oldadmin      False Former IT admin (left 2025)   
+ayork              True Daily-use account             
+ehayes             True Daily-use account             
+fshaw              True Daily-use account             
+idiaz              True Legacy account                
+svc-backup         True Backup job                    
+svc-sql            True SQL service                   
+temp.contractor    True Summer contractor 2025        
+test.user          True Created for app testing       
+vnash              True Legacy account                
+zmarsh             True Legacy account                
+
+
+
+

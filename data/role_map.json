@@ -1,0 +1,40 @@
+{
+  "_baseline": [
+    "GG_All_Staff",
+    "GG_VPN_Users"
+  ],
+  "Finance": [
+    "GG_Finance",
+    "DL_Finance_Share_RW"
+  ],
+  "HR": [
+    "GG_HR",
+    "DL_HR_Share_RW"
+  ],
+  "Sales": [
+    "GG_Sales",
+    "DL_CRM_Users"
+  ],
+  "Engineering": [
+    "GG_Engineering",
+    "DL_Source_Repo_RW"
+  ],
+  "IT": [
+    "GG_IT",
+    "DL_IT_Tools"
+  ],
+  "title_extras": {
+    "AP Specialist": [
+      "DL_AP_Payments_Approve"
+    ],
+    "Accountant": [
+      "DL_AP_Vendor_Create"
+    ],
+    "Systems Administrator": [
+      "DL_Server_Logon"
+    ],
+    "Finance Manager": [
+      "DL_Finance_Reports"
+    ]
+  }
+}

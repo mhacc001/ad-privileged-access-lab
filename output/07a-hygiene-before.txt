@@ -1,0 +1,17 @@
+
+Account         Type    Enabled Groups Findings                                             
+-------         ----    ------- ------ --------                                             
+adm-oldadmin    Admin     False      1 Disabled but in 1 group(s)                           
+idiaz           Person     True      4 Terminated 2026-11-20 but enabled                    
+svc-backup      Service    True      1 Service account password never rotates (move to gMSA)
+svc-sql         Service    True      0 Service account password never rotates (move to gMSA)
+temp.contractor Person     True      2 Orphaned (not in HR)                                 
+test.user       Person     True      1 Orphaned (not in HR)                                 
+vnash           Person     True      4 Terminated 2026-11-20 but enabled                    
+zmarsh          Person     True      5 Terminated 2026-11-20 but enabled                    
+
+
+
+Accounts reviewed: 42 | flagged: 8 (19%)
+  orphaned: 2 | terminated-but-enabled: 3 | disabled-with-groups: 1 | no manager: 0 | non-rotating passwords: 2
+

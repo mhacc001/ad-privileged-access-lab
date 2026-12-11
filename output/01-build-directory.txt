@@ -1,0 +1,78 @@
+=== OU tree ===
+Admin,Contoso
+Admin-Groups,Admin,Contoso
+Contoso
+Disabled-Users,Contoso
+Engineering,Users,Contoso
+Finance,Users,Contoso
+Groups,Contoso
+HR,Users,Contoso
+IT,Users,Contoso
+Resource,Groups,Contoso
+Role,Groups,Contoso
+Sales,Users,Contoso
+Service-Accounts,Contoso
+Tier0-Accounts,Admin,Contoso
+Tier1-Accounts,Admin,Contoso
+Users,Contoso
+=== Groups ===
+
+Name                     GroupScope OU          
+----                     ---------- --          
+DL_AP_Payments_Approve  DomainLocal Resource    
+DL_AP_Vendor_Create     DomainLocal Resource    
+DL_CRM_Users            DomainLocal Resource    
+DL_Finance_Reports      DomainLocal Resource    
+DL_Finance_Share_RW     DomainLocal Resource    
+DL_HR_Reports           DomainLocal Resource    
+DL_HR_Share_RW          DomainLocal Resource    
+DL_IT_Tools             DomainLocal Resource    
+DL_Server_Logon         DomainLocal Resource    
+DL_Source_Repo_RW       DomainLocal Resource    
+GG_All_Staff                 Global Role        
+GG_Engineering               Global Role        
+GG_Finance                   Global Role        
+GG_HR                        Global Role        
+GG_IT                        Global Role        
+GG_Sales                     Global Role        
+GG_VPN_Users                 Global Role        
+Helpdesk-Password-Reset      Global Admin-Groups
+Tier0-Admins                 Global Admin-Groups
+Tier1-Server-Admins          Global Admin-Groups
+
+
+
+=== Default domain password policy ===
+
+
+MinPasswordLength    : 12
+ComplexityEnabled    : True
+PasswordHistoryCount : 12
+MaxPasswordAge       : 180.00:00:00
+LockoutThreshold     : 5
+LockoutDuration      : 00:30:00
+
+
+
+
+=== Fine-grained policy for admins ===
+
+
+Name              : FGPP-Admins
+MinPasswordLength : 16
+MaxPasswordAge    : 90.00:00:00
+LockoutThreshold  : 3
+AppliesTo         : {CN=Tier1-Server-Admins,OU=Admin-Groups,OU=Admin,OU=Contoso,DC=contoso,DC=lab, CN=Tier0-Admins,OU=Admin-Groups,OU=Admin,OU=Contoso,DC=contoso,DC=lab}
+
+
+
+
+=== GPO links on Contoso\Users ===
+
+DisplayName           Enabled Enforced
+-----------           ------- --------
+Contoso - Screen Lock    True    False
+
+
+
+

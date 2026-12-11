@@ -1,0 +1,8 @@
+"Group","Account","Enabled","Findings"
+"Domain Admins","Administrator","True","Built-in (break-glass): vault password, monitor use"
+"Domain Admins","adm-ehayes","True",""
+"Enterprise Admins","Administrator","True","Built-in (break-glass): vault password, monitor use"
+"Schema Admins","Administrator","True","Built-in (break-glass): vault password, monitor use"
+"Administrators","Administrator","True","Built-in (break-glass): vault password, monitor use"
+"Administrators","adm-ehayes","True",""
+

@@ -1,0 +1,10 @@
+"Request","User","Group","Approver","Decision","Reason"
+"REQ-101","nwest","DL_Finance_Reports","aneal","Approved","Approved by manager"
+"REQ-102","mkerr","DL_Finance_Reports","kgrant","Approved","Approved by manager"
+"REQ-103","epike","DL_AP_Vendor_Create","epike","Rejected","Self-approval not allowed"
+"REQ-104","rtate","DL_Source_Repo_RW","aneal","Rejected","Approver aneal is not the manager (ireed)"
+"REQ-105","istone","DL_Server_Logon","ehayes","Approved","Approved by manager"
+"REQ-106","olane","DL_HR_Reports","ireed","Approved","Approved by manager"
+"REQ-107","lpage","Domain Admins","ehayes","Rejected","Privileged group: use the separate admin-account process"
+"REQ-108","lvance","DL_AP_Payments_Approve","aneal","Rejected","SoD conflict with DL_AP_Vendor_Create"
+

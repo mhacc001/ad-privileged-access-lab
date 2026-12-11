@@ -1,0 +1,23 @@
+
+Group             Account       Enabled Findings                                                                                                  
+-----             -------       ------- --------                                                                                                  
+Account Operators fshaw            True Daily-use account holds admin rights; Member of legacy built-in group Account Operators                   
+Administrators    adm-ehayes       True                                                                                                           
+Administrators    Administrator    True Built-in (break-glass): vault password, monitor use                                                       
+Administrators    adm-oldadmin    False Disabled but still privileged                                                                             
+Administrators    ayork            True Daily-use account holds admin rights                                                                      
+Administrators    ehayes           True Daily-use account holds admin rights                                                                      
+Administrators    svc-backup       True Service account holds admin rights; Has SPN (Kerberoastable) in a privileged group; Password never expires
+Domain Admins     adm-ehayes       True                                                                                                           
+Domain Admins     Administrator    True Built-in (break-glass): vault password, monitor use                                                       
+Domain Admins     ayork            True Daily-use account holds admin rights                                                                      
+Domain Admins     ehayes           True Daily-use account holds admin rights                                                                      
+Domain Admins     svc-backup       True Service account holds admin rights; Has SPN (Kerberoastable) in a privileged group; Password never expires
+Enterprise Admins Administrator    True Built-in (break-glass): vault password, monitor use                                                       
+Schema Admins     Administrator    True Built-in (break-glass): vault password, monitor use                                                       
+
+
+
+Privileged memberships: 14 | accounts: 7 | flagged memberships: 8 | flagged accounts: 5
+adminCount=1 leftovers (no longer privileged): 0 
+

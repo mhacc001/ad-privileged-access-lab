@@ -1,0 +1,11 @@
+<powershell>
+$pw = '__PW__'
+net user Administrator $pw
+Set-Item WSMan:\localhost\Service\AllowUnencrypted -Value $false
+Enable-PSRemoting -Force -SkipNetworkProfileCheck
+Set-NetFirewallRule -Name 'WINRM-HTTP-In-TCP-PUBLIC' -RemoteAddress Any -ErrorAction SilentlyContinue
+New-NetFirewallRule -DisplayName 'WinRM 5985 lab' -Direction Inbound -Protocol TCP -LocalPort 5985 -Action Allow -ErrorAction SilentlyContinue
+Rename-Computer -NewName 'DC01' -Force
+Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
+Restart-Computer -Force
+</powershell>

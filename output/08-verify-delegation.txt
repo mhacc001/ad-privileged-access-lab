@@ -1,0 +1,13 @@
+
+Test                                   Expected Result  Pass
+----                                   -------- ------  ----
+Reset password for mkerr (Sales user)  Allowed  Allowed PASS
+Unlock jsloan (Sales user)             Allowed  Allowed PASS
+Add self to Domain Admins              Denied   Denied  PASS
+Reset password for adm-ehayes (Tier 0) Denied   Denied  PASS
+Disable aneal (no right to disable)    Denied   Denied  PASS
+
+
+
+Passed 5 / 5 as user CONTOSO\fshaw
+
