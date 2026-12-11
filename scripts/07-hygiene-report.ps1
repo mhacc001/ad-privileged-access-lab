@@ -11,7 +11,7 @@ $rows = foreach ($u in $users) {
   if ($kind -eq 'Person') {
     if (-not $h -and $u.Enabled) { $f += 'Orphaned (not in HR)' }
     elseif (-not $h) { $parked++ }
-    elseif ($h.Status -eq 'Terminated' -and $u.Enabled) { $f += "Terminated $($h.TermDate) but enabled" }
+    elseif ($h.Status -eq 'Terminated' -and $u.Enabled) { $f += "Terminated in HR but enabled" }
     if ($u.Enabled -and $h -and $h.Manager -and -not $u.Manager) { $f += 'No manager set' }
   }
   if (-not $u.Enabled -and $u.MemberOf.Count -gt 0) { $f += "Disabled but in $($u.MemberOf.Count) group(s)" }

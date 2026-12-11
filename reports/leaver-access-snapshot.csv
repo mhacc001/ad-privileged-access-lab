@@ -1,5 +1,4 @@
-"User","TermDate","Groups","Snapshot"
-"zmarsh","2026-11-20","DL_AP_Payments_Approve;DL_Finance_Share_RW;GG_Finance;GG_VPN_Users;GG_All_Staff","2026-12-11T20:33:55"
-"idiaz","2026-11-20","DL_CRM_Users;GG_Sales;GG_VPN_Users;GG_All_Staff","2026-12-11T20:33:55"
-"vnash","2026-11-20","DL_IT_Tools;GG_IT;GG_VPN_Users;GG_All_Staff","2026-12-11T20:33:56"
-
+"User","Groups"
+"zmarsh","DL_AP_Payments_Approve;DL_Finance_Share_RW;GG_Finance;GG_VPN_Users;GG_All_Staff"
+"idiaz","DL_CRM_Users;GG_Sales;GG_VPN_Users;GG_All_Staff"
+"vnash","DL_IT_Tools;GG_IT;GG_VPN_Users;GG_All_Staff"

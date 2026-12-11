@@ -1,5 +1,5 @@
 [APPLY] Leaver
-  - offboard zmarsh (terminated 2026-11-20): snapshot 5 groups, disable, strip groups, move to Disabled-Users
-  - offboard idiaz (terminated 2026-11-20): snapshot 4 groups, disable, strip groups, move to Disabled-Users
-  - offboard vnash (terminated 2026-11-20): snapshot 4 groups, disable, strip groups, move to Disabled-Users
+  - offboard zmarsh (terminated in HR): snapshot 5 groups, disable, strip groups, move to Disabled-Users
+  - offboard idiaz (terminated in HR): snapshot 4 groups, disable, strip groups, move to Disabled-Users
+  - offboard vnash (terminated in HR): snapshot 4 groups, disable, strip groups, move to Disabled-Users
 

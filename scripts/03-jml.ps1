@@ -45,7 +45,7 @@ switch ($Mode) {
     $u = Get-ADUser -Filter "SamAccountName -eq '$($r.SamAccountName)'" -Properties MemberOf, Enabled
     if (-not $u) { continue }
     $groups = $u.MemberOf | ForEach-Object { (Get-ADGroup $_).Name }
-    "  - offboard $($r.SamAccountName) (terminated $($r.TermDate)): snapshot $($groups.Count) groups, disable, strip groups, move to Disabled-Users"
+    "  - offboard $($r.SamAccountName) (terminated in HR): snapshot $($groups.Count) groups, disable, strip groups, move to Disabled-Users"
     if ($Apply) {
       [pscustomobject]@{ User=$r.SamAccountName; TermDate=$r.TermDate; Groups=($groups -join ';'); Snapshot=(Get-Date).ToString('s') } |
         Export-Csv C:\Lab\logs\leaver-access-snapshot.csv -Append -NoTypeInformation
